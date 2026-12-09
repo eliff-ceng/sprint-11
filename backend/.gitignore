@@ -1,0 +1,8 @@
+node_modules/
+.env
+coverage/
+.DS_Store
+.env.*
+!.env.example
+**/run-results.json
+**/newman/
